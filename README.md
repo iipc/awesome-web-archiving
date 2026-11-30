@@ -63,7 +63,7 @@ This section provides a curated list of training materials, documentation, and e
 
 * [GLAM Workbench: Web Archives](https://glam-workbench.github.io/web-archives/) - See also [this related blog post on 'Asking questions with web archives'](https://netpreserveblog.wordpress.com/2020/05/28/asking-questions-with-web-archives/).
 * [Archives Unleashed Toolkit documentation](https://aut.docs.archivesunleashed.org/)
-* [Reading an archived Expo '98 roster](https://h1dr4.dev/cases/read?type=dossier&id=eda3ada0-effb-4816-8e26-3d3b7aab8f19&tip=797) - An illustrated exercise in comparing archived page text, HTML attributes, and capture dates in Arquivo.pt. Contains a Bellingcat challenge solution.
+* [Reading an archived Expo '98 roster](https://h1dr4.dev/cases/read?type=dossier&id=eda3ada0-effb-4816-8e26-3d3b7aab8f19&tip=818) - An illustrated exercise in tracing an archived roster, HTML references, and an original flag image across separate Arquivo.pt captures. Contains a Bellingcat challenge solution.
 * [Tutorial for Humanities researchers about how to explore Arquivo.pt](https://sobre.arquivo.pt/en/tutorial-for-humanities-researchers-about-how-to-use-arquivo-pt/)
 
 ## Resources for Web Publishers
