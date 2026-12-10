@@ -182,6 +182,7 @@ This list of tools and software is intended to briefly describe some of the most
 * [warc-safe](https://github.com/natliblux/warc-safe) - Automatic detection of viruses and NSFW content in WARC files.
 * [WarcPartitioner](https://github.com/helgeho/WarcPartitioner) - Partition (W)ARC Files by MIME Type and Year. *(Stable)*
 * [warcrefs](https://github.com/arcalex/warcrefs) - Web archive deduplication tools. *(Stable)*
+* [Wayback Machine Scraper](https://apify.com/andreaajohansen/internet-archive-wayback) - Hosted tool that lists every Wayback Machine capture of a URL, prefix or domain through the Internet Archive CDX API (timestamp, status code, MIME type, digest, replay link), with collapse and date filters, and exports to CSV/JSON/Excel; also searches archive.org items. Closed source, paid per result. *(Stable)*
 * [webarchive-indexing](https://github.com/ikreymer/webarchive-indexing) - Tools for bulk indexing of WARC/ARC files on Hadoop, EMR or local file system.
 * [wikiteam](https://github.com/WikiTeam/wikiteam) - Tools for downloading and preserving wikis. *(Stable)*
 * [warc2zip](http://github.com/commoncrawl/warc2zip) - Tool for converting WARCs to zip files of captures, preserving metadata. *(Stable)*
