@@ -1,5 +1,22 @@
 # Contribution Guidelines
 
+## What belongs here
+
+This is a curated list, not a directory. Every entry must be directly relevant to web archiving: capturing, preserving, replaying, indexing or analyzing archived websites. Tools for backing up only your own data, or that of individual applications that happen to use a browser as a runtime environment, are out of scope.
+
+Beyond that, we weigh how many of these a submission has. The more, the stronger the case:
+
+* **Open source.**
+* **Freely available**, not only as a paid or hosted service.
+* **Widely adopted**: used in a formal web archiving programme, or showing real community use and activity.
+* **Built on community standards** such as [WARC](https://iipc.github.io/warc-specifications/), WACZ, [CDX](https://archive.org/web/researcher/cdx_file_format.php)/CDXJ or [Memento](https://tools.ietf.org/html/rfc7089), rather than a format of its own.
+* **Recommended by someone other than its authors.** Submitting your own project is not disqualifying, but it carries less weight than an independent recommendation.
+* **Part of the web archiving community.** A project whose authors or users are active in the field. Not submitted to many unrelated awesome lists at once.
+
+Submissions that meet few of these criteria, or whose main purpose is promoting a new product, will usually be closed.
+
+## How to submit
+
 Please ensure your pull request adheres to the following guidelines:
 
 * Use the following format:
@@ -9,10 +26,3 @@ Please ensure your pull request adheres to the following guidelines:
 * New categories or improvements to the existing categorization are welcome.
 * Check your spelling and grammar.
 * The pull request and commit should have a useful title.
-
-Unsure whether something fits here or not? Answering these questions will help.
-
-* Is the tool used in a formal web archiving programme?
-* Does it archive or capture and preserve other people's data not just backup your own?
-* Does it make use of widely accepted web archiving standards ([WARC](https://iipc.github.io/warc-specifications/), [Memento](https://tools.ietf.org/html/rfc7089), [CDX](https://archive.org/web/researcher/cdx_file_format.php), etc.)?
-* Is it focused on a broader sense of web sites and web-like platforms (public, interlinked), and not on individual applications that just happen to use a browser as a runtime environment?
