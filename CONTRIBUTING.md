@@ -8,7 +8,6 @@ Resources focused primarily on any of the following are out of scope:
 
 * Backing up your own data, or that of an individual application that just happens to use a browser as a runtime environment.
 * Search engine optimization (SEO), backlink analysis, or competitor analysis.
-* Digital forensics or gathering evidence for legal proceedings.
 * Collecting data for large language model (LLM) training, RAG, or AI agents.
 * Monitoring live websites for uptime, change alerts, or visual comparisons.
 
