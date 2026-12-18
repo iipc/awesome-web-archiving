@@ -259,7 +259,7 @@ This list of tools and software is intended to briefly describe some of the most
 * [The Web as History](https://www.uclpress.co.uk/products/84010) - An open-source book that provides a conceptual overview to web archiving research, as well as several case studies.
 * [WS-DL Blog](https://ws-dl.blogspot.com/) - Web Science and Digital Libraries Research Group blogs about various Web archiving related topics, scholarly work, and academic trip reports.
 * [DSHR's Blog](https://blog.dshr.org/) - David Rosenthal regularly reviews and summarizes work done in the Digital Preservation field.
-* [UK Web Archive Blog](https://blogs.bl.uk/webarchive/)
+* [UK Web Archive Blog](https://www.bl.uk/stories/blogs/posts?filters=%5B%7B%22filterType%22%3A%22blog-topic%22%2C%22filterValue%22%3A%22uk-web-archive%22%7D%5D)
 * [Common Crawl Foundation Blog](https://commoncrawl.org/blog) - [rss](http://commoncrawl.org/blog/rss.xml)
 
 ### Mailing Lists
