@@ -128,7 +128,7 @@ This list of tools and software is intended to briefly describe some of the most
 * [StormCrawler](http://stormcrawler.net/) - A collection of resources for building low-latency, scalable web crawlers on Apache Storm. *(Stable)*
 * [Web2Warc](https://github.com/helgeho/Web2Warc) - An easy-to-use and highly customizable crawler that enables anyone to create their own little Web archives (WARC/CDX). *(Stable)*
 * [Wget](http://www.gnu.org/software/wget/) - An open source file retrieval utility that of [version 1.14 supports writing warcs](http://www.archiveteam.org/index.php?title=Wget_with_WARC_output). *(Stable)*
-* [Wget-lua](https://github.com/alard/wget-lua) - Wget with Lua extension. *(Stable)*
+* [Wget-lua](https://github.com/ArchiveTeam/wget-lua) - Wget with Lua extension. *(Stable)*
 * [Wpull](https://github.com/ArchiveTeam/wpull) - A Wget-compatible (or remake/clone/replacement/alternative) web downloader and crawler. *(Stable)*
 
 #### Workflow Tools
