@@ -313,6 +313,7 @@ The intention is that we only list services that allow web archives to be export
 *	[MirrorWeb](https://www.mirrorweb.com/solutions/capabilities/website-archiving)
 *	[PageFreezer](https://www.pagefreezer.com/)
 *	[Smarsh](https://www.smarsh.com/platform/compliance-management/web-archive)
+* [Web Resource Ledger](https://webresourceledger.com/) - Saves single pages or whole sites as signed, timestamped WACZ files. Source is public at <https://github.com/benpeter/web-resource-ledger> under the PolyForm Shield license.
 
 ## Public Data
 
