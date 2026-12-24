@@ -1,0 +1,45 @@
+# Flags PRs from first-time contributors who have recently opened PRs to
+# several other awesome lists, which is a common pattern for
+# automated promotion.
+#
+# Uses pull_request_target so the token can write to PRs from forks.
+# SECURITY: this job must never check out or run code from the PR.
+name: Spam check
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  check:
+    if: >-
+      github.event.pull_request.author_association == 'FIRST_TIME_CONTRIBUTOR' ||
+      github.event.pull_request.author_association == 'FIRST_TIMER'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Flag if author opened PRs to 3+ other awesome lists in 14 days
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          SINCE=$(date -u -d '14 days ago' +%Y-%m-%d)
+          REPOS=$(gh search prs --author "$AUTHOR" --created ">=$SINCE" \
+                    --limit 200 --json repository \
+                  | jq -r --arg repo "$REPO" '
+                      [.[].repository.nameWithOwner
+                       | select(test("awesome"; "i"))
+                       | select(ascii_downcase != ($repo | ascii_downcase))]
+                      | unique | .[]')
+          COUNT=$(printf '%s' "$REPOS" | grep -c . || true)
+          echo "$AUTHOR opened PRs to $COUNT other awesome repos since $SINCE:"
+          printf '%s\n' "$REPOS"
+
+          if [ "$COUNT" -ge 3 ]; then
+            gh pr comment "$PR" --repo "$REPO" --body "Thanks for your submission. As this account has opened pull requests to $COUNT other awesome lists in the last two weeks, please check that your submission meets the [inclusion criteria]($GITHUB_SERVER_URL/$REPO/blob/main/CONTRIBUTING.md). This is a curated list, not a directory: every entry must be directly relevant to the core processes of web archiving, and submissions whose main purpose is promoting a new product will usually be closed."
+            gh pr edit "$PR" --repo "$REPO" --add-label possible-spam
+          fi
