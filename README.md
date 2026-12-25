@@ -115,6 +115,7 @@ This list of tools and software is intended to briefly describe some of the most
 * [F(b)arc](https://github.com/justinlittman/fbarc) - A commandline tool and Python library for archiving data from [Facebook](https://www.facebook.com/) using the [Graph API](https://developers.facebook.com/docs/graph-api). *(Stable)*
 * [Social Feed Manager](https://gwu-libraries.github.io/sfm-ui/) - Open source software that enables users to create social media collections from Twitter, Tumblr, Flickr, and Sina Weibo public APIs. *(Stable)*
 * [twarc](https://github.com/DocNow/twarc) - A command line tool and Python library for archiving Twitter JSON data. *(Stable)*
+* [x-snowflake-wayback-kit](https://github.com/liuyan-wjy/x-snowflake-wayback-kit) - Zero-dependency JavaScript CLI and ESM library for decoding 64-bit X/Twitter Snowflake timestamps and building merged Wayback Machine CDX queries across `twitter.com`, `x.com`, and `mobile.twitter.com`.
 
 #### Web Crawlers
 
